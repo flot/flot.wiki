@@ -62,17 +62,17 @@ A place for the community to share cool uses of Flot!
 
  - [Monitis](http://portal.monitis.com), a leading IT monitoring service, switched from Flash to Flot.
 
+ - [count.ly](http://count.ly) uses Flot to power its real-time mobile analytics platform.
+
  - [CNMonitor](http://cnmonitor.sourceforge.net) uses Flot to monitor LDAP servers.
+
+ - Flot powers that charts at [analyticsportfolio.com](https://analyticsportfolio.com).
 
  - The [MapLarge](http://maplarge.com) API uses Flot for performance monitoring.
 
  - [Alkaline](http://www.alkalineapp.com) uses Flot to display visitor analytics.
 
  - [BitMeter](http://codebox.org.uk/pages/bitmeterOs) uses Flot to visualize realtime network statistics.
-
- - Flot powers that charts at [analyticsportfolio.com](https://analyticsportfolio.com).
-
- - [count.ly](http://count.ly) uses Flot to power its real-time mobile analytics platform.
 
  - Flot powers [NextDB](http://nextdb.net)'s admin pages.
 
@@ -88,19 +88,19 @@ A place for the community to share cool uses of Flot!
 
 ### Media ###
 
- - [airfighters.com](http://www.airfighters.com) uses Flot to plot detailed statistics on photo submissions.
-
- - The [Santa Fe Tribune](http://santafetribune.org) uses Flot to [visualize spending](http://santafetribune.org/data/NM_grt_queries.php?scope=desc&industry[]=722110+-+FULL-SERVICE+RESTAURANTS&industry[]=722210+-+LIMITED+SERVICE+EATING+PLACES&location[]=01123+-+Santa+Fe+%28city%29&param=gross_receipts&search=search#) by industry sector.
+ - Flot is used to chart Wikimedia [project statistics](http://toolserver.org/~emijrp/wmcharts).
 
  - Flot is used to build cool bubble plots at [Cracking the City](http://www.crackingthecity.net/diagram).
 
- - Flot is used to chart Wikimedia [project statistics](http://toolserver.org/~emijrp/wmcharts).
+ - [airfighters.com](http://www.airfighters.com) uses Flot to plot detailed statistics on photo submissions.
+
+ - The [Santa Fe Tribune](http://santafetribune.org) uses Flot to [visualize spending](http://santafetribune.org/data/NM_grt_queries.php?scope=desc&industry[]=722110+-+FULL-SERVICE+RESTAURANTS&industry[]=722210+-+LIMITED+SERVICE+EATING+PLACES&location[]=01123+-+Santa+Fe+%28city%29&param=gross_receipts&search=search#) by industry sector.
 
 ### Physical Data Monitoring ###
 
  - [Melbourne Burning](http://www.melbourneburning.com) uses Flot to visualize weather data.
 
- - [Meteo Asciano] uses Flot to [visualize weather data](http://www.meteoasciano.it/?Situazione_Odierna).
+ - [Meteo Asciano](http://www.meteoasciano.it) uses Flot to [visualize weather data](http://www.meteoasciano.it/?Situazione_Odierna).
 
  - Danny Tsang uses Flot to track [home power usage](http://www.dannytsang.co.uk/index.php/recording-currentcost-data-viewing-it-on-the-web).
 
@@ -116,7 +116,7 @@ A place for the community to share cool uses of Flot!
 
 ### Sport ###
 
- - [welovewind.com] uses Flot to visualize [wind forecasts](http://www.welovewind.com/forecasts) for Kitesurfing and Windsurfing.
+ - [welovewind.com](http://welovewind.com) uses Flot to visualize [wind forecasts](http://www.welovewind.com/forecasts) for Kitesurfing and Windsurfing.
 
  - Flot is used to plot motorcycle [racing speeds](http://www.racingsm.org/studies.php?study=vel).
 
