@@ -6,6 +6,14 @@ A place for the community to share cool uses of Flot!
 
  - NOAA's [western regional headquarters](http://www.wrh.noaa.gov) uses Flot to create [plots](http://www.wrh.noaa.gov/pqr/ms/model_spectrum.php?wfo=pqr) that combine National Weather Service forecasts with the output of multiple weather models.
 
+ - [SourceForge](http://sourceforge.net) uses Flot to produce charts of [download statistics](http://sourceforge.net/projects/win32svn/files/1.6.17/svn-win32-1.6.17.zip/stats/timeline).
+
+### Education ###
+
+ - [Parchment](http://www.parchment.com) uses Flot to plot statistics of accepted and rejected college applicants.
+
+ - Flot was used to produce [learning materials](http://www.public.asu.edu/~hnesse/classes/sir.html) for a class on Epidemiology.
+
 ### Finance ###
 
  - [CBORD](http://www.cbord.com) uses Flot for financial graphing.
@@ -14,15 +22,25 @@ A place for the community to share cool uses of Flot!
 
  - [smoothcontract](http://smoothcontract.com) uses Flot to track [financial information](http://demo.smoothcontract.com).
 
+ - [Portfolio Numbers](http://www.portfolionumbers.com) uses Flot to produce interactive charts of risk and other financial metrics.
+
  - [Tus Acciones](http://tusacciones.com) uses Flot to chart [stock information](http://tusacciones.com/prestadas).
 
  - [wiredsmallbiz.com](http://wiredsmallbiz.com) uses Flot to power [calculators](http://wiredsmallbiz.com/tools/breakEven.php) used to help inform business decisions.
 
  - Flot is used to track [interest rate movements](http://propertyloans.co.za/interest-rate-history) for home loans in South Africa.
 
+ - Flot is used to track the [dollar-pound exchange rate](http://www.dollarstopounds.biz/exchange-rate-graph.php).
+
  - [JSQuant](http://jsquant.com) uses Flot to create trend following algorithm charts.
 
  - [Stock Market Moose](http://www.stockmarketmoose.com) uses Flot to power their [Google Gadget](http://www.stockmarketmoose.com/2010/02/stockmarketmoose-charts-google-gadget).
+
+ - [Stockinetics](http://www.stockinetics.com) uses Flot to visualize stock market data.
+
+### Gaming ###
+
+ - The browser-based game [Illyriad](http://www.illyriad.co.uk) uses Flot for many in-game charts.
 
 ### Health ###
 
@@ -30,47 +48,35 @@ A place for the community to share cool uses of Flot!
 
  - Flot is used to [track Flu trends](http://xn--hlsopuls-0za.se) in Sweden, based on Twitter messages.
 
- - Flot was used to produce [learning materials](http://www.public.asu.edu/~hnesse/classes/sir.html) for a class on Epidemiology.
+ - [MyNFP](https://www.mynfp.de) uses Flot to chart [women's menstrual cycles](https://www.mynfp.de/display/view/beispielzyklus).
+
+ - Flot is used to study [the delta](http://spacefem.com/pregnant/charts/duedate2.php) between due dates and births.
 
  - [Fitnesswelt](http://www.fitnesswelt.com) uses Flot to plot BMI and other wellness statistics.
 
-### Science ###
+ - [WalkJogRun](http://www.walkjogrun.net) uses Flot to produce [training diaries](http://www.walkjogrun.net/members/Earnshavian/training?v=last30).
 
- - The [AEGIS Sed Explorer](http://aegis.ucolick.org/products/MTR/explore.html) uses Flot to plot galaxies and other celestial objects.
+ - [Gymling](http://www.gymling.com) uses Flot to track [workout routine](http://www.gymling.com/en/users/5-anssi/gym/workout-journals/12-workout-journal-example) progress.
 
- - [LTNFM](http://ltnfm.icm.edu.pl/index.php) at the University of Warsaw uses Flot to [display infrared spectra](http://www.churchard.co.uk/flot) from a substances database.
-
- - Flot is used with Jmol to display [molecular data](http://chemapps.stolaf.edu/jmol/docs/examples-11/jmol-flot.htm) graphically.
-
-### Social Media ###
-
- - [Uniknotions](http://uniknotions.com) uses Flot to display and compare profile popularity.
-
-### Sport ###
-
- - [welovewind.com] uses Flot to visualize [wind forecasts](http://www.welovewind.com/forecasts) for Kitesurfing and Windsurfing.
-
- - Flot is used to plot motorcycle [racing speeds](http://www.racingsm.org/studies.php?study=vel).
-
- - [Punters Paradise](http://www.puntersparadise.com.au) uses Flot to show [horse racing tip profits](http://www.puntersparadise.com.au/tips/).
-
- - [Sports Club Stats](http://www.sportsclubstats.com) uses Flot to plot statistics for the [NHL](http://www.sportsclubstats.com/NHL.html) and other sports.
-
-### Technology ###
+### IT Monitoring ###
 
  - [Monitis](http://portal.monitis.com), a leading IT monitoring service, switched from Flash to Flot.
 
+ - [CNMonitor](http://cnmonitor.sourceforge.net) uses Flot to monitor LDAP servers.
+
+ - The [MapLarge](http://maplarge.com) API uses Flot for performance monitoring.
+
+ - [Alkaline](http://www.alkalineapp.com) uses Flot to display visitor analytics.
+
+ - [BitMeter](http://codebox.org.uk/pages/bitmeterOs) uses Flot to visualize realtime network statistics.
+
+ - Flot powers that charts at [analyticsportfolio.com](https://analyticsportfolio.com).
+
+ - [count.ly](http://count.ly) uses Flot to power its real-time mobile analytics platform.
+
  - Flot powers [NextDB](http://nextdb.net)'s admin pages.
 
- - [End Point](http://www.endpoint.com) uses Flot to build an [interactive timeline](http://www.endpoint.com/team) of its history.
-
- - Flot is used to build cool bubble plots at [Cracking the City](http://www.crackingthecity.net/diagram).
-
- - [SyncTables](http://synctables.com) uses Flot to plot [turnover statistics](http://synctables.com/turnover-statistics-for-oscommerce.php).
-
- - [airfighters.com](http://www.airfighters.com) uses Flot to plot detailed statistics on photo submissions.
-
- - [The Spectral Game](http://spectralgame.com) uses Flot to build an [Interactive 2D Spectrum Viewer](http://spectralgame.com/2d/2dviewer/1391.htm).
+ - [SpyderMate](http://spydermate.com) SEO Tools uses Flot to power its visualizations.
 
  - Flot powers the [SEO Professional Toolbar](https://addons.mozilla.org/en-US/firefox/addon/seo-profesional-toolbar/) Firefox plugin.
 
@@ -79,5 +85,63 @@ A place for the community to share cool uses of Flot!
  - [Xtractr](http://www.pcapr.net/xtractr) uses Flot to plot network packet statistics.
 
  - [Google Analytics Evolution](http://gaevolution.appspot.com) uses Flot to visualize comparisons for data exported from Google Analytics.
+
+### Media ###
+
+ - [airfighters.com](http://www.airfighters.com) uses Flot to plot detailed statistics on photo submissions.
+
+ - The [Santa Fe Tribune](http://santafetribune.org) uses Flot to [visualize spending](http://santafetribune.org/data/NM_grt_queries.php?scope=desc&industry[]=722110+-+FULL-SERVICE+RESTAURANTS&industry[]=722210+-+LIMITED+SERVICE+EATING+PLACES&location[]=01123+-+Santa+Fe+%28city%29&param=gross_receipts&search=search#) by industry sector.
+
+ - Flot is used to build cool bubble plots at [Cracking the City](http://www.crackingthecity.net/diagram).
+
+ - Flot is used to chart Wikimedia [project statistics](http://toolserver.org/~emijrp/wmcharts).
+
+### Physical Data Monitoring ###
+
+ - [Melbourne Burning](http://www.melbourneburning.com) uses Flot to visualize weather data.
+
+ - [Meteo Asciano] uses Flot to [visualize weather data](http://www.meteoasciano.it/?Situazione_Odierna).
+
+ - Danny Tsang uses Flot to track [home power usage](http://www.dannytsang.co.uk/index.php/recording-currentcost-data-viewing-it-on-the-web).
+
+### Science ###
+
+ - [LTNFM](http://ltnfm.icm.edu.pl/index.php) at the University of Warsaw uses Flot to [display infrared spectra](http://www.churchard.co.uk/flot) from a substances database.
+
+ - The [AEGIS Sed Explorer](http://aegis.ucolick.org/products/MTR/explore.html) uses Flot to plot galaxies and other celestial objects.
+
+ - Flot is used to [visualize laboratory analyses](http://labor-e3.de/beispiel-einer-laboranalyse) of biogas reactors.
+
+ - Flot is used with Jmol to display [molecular data](http://chemapps.stolaf.edu/jmol/docs/examples-11/jmol-flot.htm) graphically.
+
+### Sport ###
+
+ - [welovewind.com] uses Flot to visualize [wind forecasts](http://www.welovewind.com/forecasts) for Kitesurfing and Windsurfing.
+
+ - Flot is used to plot motorcycle [racing speeds](http://www.racingsm.org/studies.php?study=vel).
+
+ - The [Madison Ultimate Frisbee Association](http://mufa.org) uses Flot to track the fairness of [ultimate frisbee teams](http://madisonultimate.com).
+
+ - [Punters Paradise](http://www.puntersparadise.com.au) uses Flot to show [horse racing tip profits](http://www.puntersparadise.com.au/tips/).
+
+ - [Sports Club Stats](http://www.sportsclubstats.com) uses Flot to plot statistics for the [NHL](http://www.sportsclubstats.com/NHL.html) and other sports.
+
+ - Flot is used to visual [NHL team statistics](http://www.nhlcharts.net) over time.
+
+### Technology ###
+
+ - [FindMyRoof](http://www.findmyroof.com) uses Flot to visualize [statistics for major cities](http://www.findmyroof.com/citypedia/ca/san-francisco).
+
+ - [carpricegraph.com](http://carpricegraph.com) uses Flot to visualize prices of used automobiles.
+
+ - [Uniknotions](http://uniknotions.com) uses Flot to display and compare profile popularity.
+
+ - [Quizmash](http://www.quizmash.com) uses Flot to power charts on its crowd-sourced quiz site.
+
+ - [End Point](http://www.endpoint.com) uses Flot to build an [interactive timeline](http://www.endpoint.com/team) of its history.
+
+ - [SyncTables](http://synctables.com) uses Flot to plot [turnover statistics](http://synctables.com/turnover-statistics-for-oscommerce.php).
+
+ - [The Spectral Game](http://spectralgame.com) uses Flot to build an [Interactive 2D Spectrum Viewer](http://spectralgame.com/2d/2dviewer/1391.htm).
 
  - The [Undercover](http://code.google.com/p/undercover) code coverage analyzer uses Flot to chart metrics.
