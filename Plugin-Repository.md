@@ -20,6 +20,10 @@ Gives Flot the ability to create candlestick (open-high-low-close) charts.
 _by Michael Zinsmaier, based on work by nergal.dev_ -
 Allows line plots to produce smooth curves.
 
+[Direction](http://code.google.com/p/jquery-flot-direction/)
+_by perl123_ -
+This plugin can help you to draw your data that have direction or other secondary data value like wind. [Example](http://jsfiddle.net/DrFiZ/kGaw8/4/)
+
 [Extents](http://code.google.com/p/flot-extents)
 _by Serge V. Izmaylov_ -
 Gives Flot the ability to create gantt-like bars with dependencies.
