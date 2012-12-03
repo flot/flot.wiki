@@ -145,3 +145,5 @@ A place for the community to share cool uses of Flot!
  - [The Spectral Game](http://spectralgame.com) uses Flot to build an [Interactive 2D Spectrum Viewer](http://spectralgame.com/2d/2dviewer/1391.htm).
 
  - The [Undercover](http://code.google.com/p/undercover) code coverage analyzer uses Flot to chart metrics.
+
+ - [Mozilla](http://mozilla.org) uses Flot in a variety of web tools, mostly to plot test results.
