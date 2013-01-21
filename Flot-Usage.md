@@ -116,6 +116,8 @@ A place for the community to share cool uses of Flot!
 
 ### Sport ###
 
+ - [Atlantic Swell](http://xeebee.hd.free.fr/atlantic-swell) measured by buoy (real time data) and wave forecast to know how good are east atlantic waves for surfing or what ever you want to use to.
+
  - [welovewind.com](http://welovewind.com) uses Flot to visualize [wind forecasts](http://www.welovewind.com/forecasts) for Kitesurfing and Windsurfing.
 
  - Flot is used to plot motorcycle [racing speeds](http://www.racingsm.org/studies.php?study=vel).
