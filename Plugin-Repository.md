@@ -74,6 +74,10 @@ Algorithms to create sorted / pareto plots.
 _by [skeleton9](https://github.com/skeleton9)_ -
 Extends the core stacking plugin with the ability to stack percentages.
 
+[Stack Positive Negative Bars](https://github.com/ericliao/flot-stackbars)
+_by [ericliao](https://github.com/ericliao)_ -
+A version of the stacking plugin which can stack positive and negative bars.
+
 [Waterfall](http://jumflot.jumware.com/waterfall.html)
 _by [Jürgen Marsch](https://github.com/jumjum123)_ -
 Extends the core stacking plugin to produce waterfall plots.
