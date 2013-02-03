@@ -4,15 +4,15 @@ Please feel free to add your plugin to the list, but follow the same format as t
 
 ### Additional Plot Types ###
 
-[Bandwidth](http://jumflot.jumware.com/bandwidth.html)
+[Bandwidth](http://jumflot.jumware.com/examples/Experimental/Bandwidth.html)
 _by [Jürgen Marsch](https://github.com/jumjum123)_ -
 Gives Flot the ability to draw low-high value pairs as filled bars.
 
-[Bubbles](http://jumflot.jumware.com/bubbles.html)
+[Bubbles](http://jumflot.jumware.com/examples/Experimental/Bubbles.html)
 _by [Jürgen Marsch](https://github.com/jumjum123)_ -
 Gives Flot the ability to create bubble (scatter-size) plots.
 
-[Candlestick](http://jumflot.jumware.com/candlestick.html)
+[Candlestick](http://jumflot.jumware.com/examples/Experimental/Candlestick.html)
 _by [Jürgen Marsch](https://github.com/jumjum123)_ -
 Gives Flot the ability to create candlestick (open-high-low-close) charts.
 
@@ -28,7 +28,7 @@ This plugin can help you to draw your data that have direction or other secondar
 _by Serge V. Izmaylov_ -
 Gives Flot the ability to create gantt-like bars with dependencies.
 
-[Gantt](http://jumflot.jumware.com/Gantt.html)
+[Gantt](http://jumflot.jumware.com/examples/Experimental/Gantt.html)
 _by [Jürgen Marsch](https://github.com/jumjum123)_ -
 Gives Flot the ability to create gantt charts with optional connected steps.
 
@@ -36,11 +36,11 @@ Gives Flot the ability to create gantt charts with optional connected steps.
 _by [Asís García](https://github.com/asis)_ -
 Gives Flot the ability to create pyramid distribution charts.
 
-[Pyramid](http://jumflot.jumware.com/pyramid.html)
+[Pyramid](http://jumflot.jumware.com/examples/Experimental/Pyramid.html)
 _by [Jürgen Marsch](https://github.com/jumjum123)_ -
 An alternate pyramid plugin with additional features.
 
-[Spider](http://jumflot.jumware.com/spider.html)
+[Spider](http://jumflot.jumware.com/examples/Experimental/Spider.html)
 _by [Jürgen Marsch](https://github.com/jumjum123)_ -
 Gives Flot the ability to draw spider (radar/web) plots.
 
