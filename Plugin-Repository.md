@@ -18,7 +18,7 @@ Gives Flot the ability to create candlestick (open-high-low-close) charts.
 
 [Curved Lines](http://www.billigerbiken.de/CurvedLines)
 _by Michael Zinsmaier, based on work by nergal.dev_ -
-Allows line plots to produce smooth curves.
+Allows line plots to produce smooth curves ([GitHub repository](https://github.com/MichaelZinsmaier/CurvedLines)).
 
 [Direction](http://code.google.com/p/jquery-flot-direction/)
 _by perl123_ -
