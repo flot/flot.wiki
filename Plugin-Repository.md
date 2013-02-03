@@ -54,7 +54,7 @@ Gives Flot the ability to plot data as HTML tables.
 _by [analoureiro99](https://github.com/analoureiro99)_ -
 An alternative to the core fill-between plugin.
 
-[Growing](http://jumflot.jumware.com/grow.html)
+[Growing](http://jumflot.jumware.com/examples/Experimental/grow.html)
 _by [Jürgen Marsch](https://github.com/jumjum123)_ -
 Allows smooth animation of lines and areas on plot load.
 
