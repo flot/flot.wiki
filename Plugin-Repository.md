@@ -66,6 +66,10 @@ An extension of the [threshold plugin](http://people.iola.dk/olau/flot/examples/
 _by Benjamin Buffet_ -
 Displays bars side-by-side rather than overlaid.
 
+[Side-by-side Improved](https://github.com/pkoltermann/SideBySideImproved)
+_by [pkoltermann](https://github.com/pkoltermann)_ -
+_Benjamin Buffet_ plugin modified to work with stacking.
+
 [Sort](http://jumflot.jumware.com/algorithm2.html)
 _by [Jürgen Marsch](https://github.com/jumjum123)_ -
 Algorithms to create sorted / pareto plots.
