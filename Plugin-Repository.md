@@ -44,7 +44,7 @@ An alternate pyramid plugin with additional features.
 _by [Jürgen Marsch](https://github.com/jumjum123)_ -
 Gives Flot the ability to draw spider (radar/web) plots.
 
-[Table](http://jumflot.jumware.com/table.html)
+[Table](http://jumflot.jumware.com/table.html) (_broken link_)
 _by [Jürgen Marsch](https://github.com/jumjum123)_ -
 Gives Flot the ability to plot data as HTML tables.
 
@@ -70,7 +70,7 @@ Displays bars side-by-side rather than overlaid.
 _by [pkoltermann](https://github.com/pkoltermann)_ -
 _Benjamin Buffet_ plugin modified to work with stacking.
 
-[Sort](http://jumflot.jumware.com/algorithm2.html)
+[Sort](http://jumflot.jumware.com/examples/Experimental/Algorithm2.html)
 _by [Jürgen Marsch](https://github.com/jumjum123)_ -
 Algorithms to create sorted / pareto plots.
 
@@ -82,13 +82,13 @@ Extends the core stacking plugin with the ability to stack percentages.
 _by [ericliao](https://github.com/ericliao)_ -
 A version of the stacking plugin which can stack positive and negative bars.
 
-[Waterfall](http://jumflot.jumware.com/waterfall.html)
+[Waterfall](http://jumflot.jumware.com/examples/Experimental/waterfall.html)
 _by [Jürgen Marsch](https://github.com/jumjum123)_ -
 Extends the core stacking plugin to produce waterfall plots.
 
 ### Labeling ###
 
-[Annotations](http://jumflot.jumware.com/annotate.html)
+[Annotations](http://jumflot.jumware.com/annotate.html) (_broken link_ - [see Flot example](http://www.flotcharts.org/flot/examples/annotating/index.html)), 
 _by [Jürgen Marsch](https://github.com/jumjum123)_ -
 Attaches annotation marks to the top of a plot.
 
@@ -120,7 +120,7 @@ Draws multiple axes through the plot's origin.
 
 ### Miscellaneous ###
 
-[Algorithms](http://jumflot.jumware.com/algorithm.html)
+[Algorithms](http://jumflot.jumware.com/examples/Experimental/Algorithm.html)
 _by [Jürgen Marsch](https://github.com/jumjum123)_ -
 Enables basic (min, max, average) and user-defined aggregation functions.
 
