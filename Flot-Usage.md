@@ -38,6 +38,8 @@ A place for the community to share cool uses of Flot!
 
  - [Stockinetics](http://www.stockinetics.com) uses Flot to visualize stock market data.
 
+ - [Data Deflator](http://datadeflator.com) uses Flot to visualize the [Federal Reserve Z.1 Flow of Funds](http://www.federalreserve.gov/releases/z1/current/), equities, and more.
+
 ### Gaming ###
 
  - The browser-based game [Illyriad](http://www.illyriad.co.uk) uses Flot for many in-game charts.
