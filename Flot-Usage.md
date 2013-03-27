@@ -115,6 +115,8 @@ A place for the community to share cool uses of Flot!
  - Flot is used to [visualize laboratory analyses](http://labor-e3.de/beispiel-einer-laboranalyse) of biogas reactors.
 
  - Flot is used with Jmol to display [molecular data](http://chemapps.stolaf.edu/jmol/docs/examples-11/jmol-flot.htm) graphically.
+ 
+ - The [expansion of the Universe](http://www.craigmbooth.com/hubble/) is visualized, interactively.
 
 ### Sport ###
 
