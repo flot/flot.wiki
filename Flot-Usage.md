@@ -116,7 +116,7 @@ A place for the community to share cool uses of Flot!
 
  - Flot is used with Jmol to display [molecular data](http://chemapps.stolaf.edu/jmol/docs/examples-11/jmol-flot.htm) graphically.
  
- - The [expansion of the Universe](http://www.craigmbooth.com/hubble/) is visualized, interactively.
+ - Measurements of the [expansion of the Universe](http://www.craigmbooth.com/hubble/) are visualized, interactively, with Flot.
 
 ### Sport ###
 
