@@ -153,3 +153,5 @@ A place for the community to share cool uses of Flot!
  - The [Undercover](http://code.google.com/p/undercover) code coverage analyzer uses Flot to chart metrics.
 
  - [Mozilla](http://mozilla.org) uses Flot in a variety of web tools, mostly to plot test results.
+
+ - [Dolibarr ERP CRM](http://dolibarr.org) uses Flot to generate all its onscreen graphic reports.
