@@ -40,6 +40,8 @@ A place for the community to share cool uses of Flot!
 
  - [Data Deflator](http://datadeflator.com) uses Flot to visualize the [Federal Reserve Z.1 Flow of Funds](http://www.federalreserve.gov/releases/z1/current/), equities, and more.
 
+ - [bitcointicker.co](http://bitcointicker.co) uses Flot to provide real time and historical Bitcoin trading 
+ information. 
 ### Gaming ###
 
  - The browser-based game [Illyriad](http://www.illyriad.co.uk) uses Flot for many in-game charts.
