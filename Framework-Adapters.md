@@ -48,6 +48,10 @@ A plugin providing Flot charts as a Struts2 tag
 _by [Philip Tellis](https://github.com/bluesmoon)_ -
 A port of the Flot charting library to YUI
 
+[Cascade Framework](https://github.com/jslegers/cascadeframework)
+_by [John Slegers](https://github.com/jslegers)_ -
+Flot is integrated into Cascade Framework's JS layer, adding responsive behavior and dependency management.
+
 #### PHP ####
 
 [Drupal-Flot](http://drupal.org/project/flot)
