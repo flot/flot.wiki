@@ -14,6 +14,8 @@ A place for the community to share cool uses of Flot!
 
  - Flot was used to produce [learning materials](http://www.public.asu.edu/~hnesse/classes/sir.html) for a class on Epidemiology.
 
+ - Flot was used to [demonstrate polynomial regression](http://polyreg.syedreza.org/).
+
 ### Finance ###
 
  - [CBORD](http://www.cbord.com) uses Flot for financial graphing.
