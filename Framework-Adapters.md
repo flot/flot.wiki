@@ -52,6 +52,10 @@ A port of the Flot charting library to YUI
 _by [John Slegers](https://github.com/jslegers)_ -
 Flot is integrated into Cascade Framework's JS layer, adding responsive behavior and dependency management.
 
+[json2flot](https://github.com/rore/json2flot)
+_by [Rotem Hermon](https://github.com/rore)_ -
+A Javascript library for collecting, aggregating and plotting real-time metrics from JSON data using flot.
+
 #### PHP ####
 
 [Drupal-Flot](http://drupal.org/project/flot)
