@@ -122,7 +122,7 @@ A place for the community to share cool uses of Flot!
  
  - Measurements of the [expansion of the Universe](http://www.craigmbooth.com/hubble/) are visualized, interactively, with Flot.
 
- - Flot is used in [STOQS](https://code.google.com/p/stoqs) to [visualize](http://odss.mbari.org/canon/default/query/) oceanographic measurement data
+ - Flot is used in [STOQS](https://code.google.com/p/stoqs) to [visualize](http://odss.mbari.org/canon/default/query/) oceanographic measurement data.
 
 ### Sport ###
 
