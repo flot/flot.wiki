@@ -161,3 +161,7 @@ A place for the community to share cool uses of Flot!
  - [Mozilla](http://mozilla.org) uses Flot in a variety of web tools, mostly to plot test results.
 
  - [Dolibarr ERP CRM](http://dolibarr.org) uses Flot to generate all its onscreen graphic reports.
+
+### Agriculture and Cattle Raising ###
+
+ - [FAEG - Federação da Agricultura e Pecuária de Goiás](http://sistemafaeg.com.br) uses Flot to generate real time graphing for monitoring cattle slaughter in slaughterhouses.
