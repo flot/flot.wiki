@@ -8,6 +8,11 @@ A place for the community to share cool uses of Flot!
 
  - [SourceForge](http://sourceforge.net) uses Flot to produce charts of [download statistics](http://sourceforge.net/projects/win32svn/files/1.6.17/svn-win32-1.6.17.zip/stats/timeline).
 
+### Agriculture and Cattle Raising ###
+
+ - [FAEG - Federação da Agricultura e Pecuária de Goiás](http://sistemafaeg.com.br) uses Flot to generate real time graphing for monitoring cattle slaughter in slaughterhouses - [Pesebem Project](http://sistemafaeg.com.br/programas-servicos/apoio-a-comercializacao/pesebem/8671-pesebem-a-balanca-do-produtor).
+
+
 ### Education ###
 
  - [Parchment](http://www.parchment.com) uses Flot to plot statistics of accepted and rejected college applicants.
@@ -161,7 +166,3 @@ A place for the community to share cool uses of Flot!
  - [Mozilla](http://mozilla.org) uses Flot in a variety of web tools, mostly to plot test results.
 
  - [Dolibarr ERP CRM](http://dolibarr.org) uses Flot to generate all its onscreen graphic reports.
-
-### Agriculture and Cattle Raising ###
-
- - [FAEG - Federação da Agricultura e Pecuária de Goiás](http://sistemafaeg.com.br) uses Flot to generate real time graphing for monitoring cattle slaughter in slaughterhouses - [Pesebem Project](http://sistemafaeg.com.br/programas-servicos/apoio-a-comercializacao/pesebem/8671-pesebem-a-balanca-do-produtor).
