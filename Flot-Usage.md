@@ -164,4 +164,4 @@ A place for the community to share cool uses of Flot!
 
 ### Agriculture and Cattle Raising ###
 
- - [FAEG - Federação da Agricultura e Pecuária de Goiás](http://sistemafaeg.com.br) uses Flot to generate real time graphing for monitoring cattle slaughter in slaughterhouses.
+ - [FAEG - Federação da Agricultura e Pecuária de Goiás](http://sistemafaeg.com.br) uses Flot to generate real time graphing for monitoring cattle slaughter in slaughterhouses - [Pesebem Project](http://sistemafaeg.com.br/programas-servicos/apoio-a-comercializacao/pesebem/8671-pesebem-a-balanca-do-produtor).
