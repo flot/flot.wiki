@@ -53,6 +53,8 @@ A place for the community to share cool uses of Flot!
 
  - The browser-based game [Illyriad](http://www.illyriad.co.uk) uses Flot for many in-game charts.
 
+ - Flot is used to display the potential profitability of gaming deals [here](http://minimumdepositcasinos.net/reviews/skyvegas-casino/)
+
 ### Health ###
 
  - [St. George's Healthcare](http://www.stgeorges.nhs.uk) uses Flot to [track MRSA and C.Diff infection performance](http://www.stgeorges.nhs.uk/performanceMRSACdiff.asp).
