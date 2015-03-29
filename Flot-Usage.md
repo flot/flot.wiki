@@ -12,6 +12,9 @@ A place for the community to share cool uses of Flot!
 
  - [FAEG - Federação da Agricultura e Pecuária de Goiás](http://sistemafaeg.com.br) uses Flot to generate real time graphing for monitoring cattle slaughter in slaughterhouses - [Pesebem Project](http://sistemafaeg.com.br/programas-servicos/apoio-a-comercializacao/pesebem/8671-pesebem-a-balanca-do-produtor).
 
+### Cartography ###
+
+- Flot was perfect for creating an [interactive map](http://bullard.esc.cam.ac.uk/~mwd27/map.html) of broadband seismometer locations in the British Isles and north west Europe.
 
 ### Education ###
 
@@ -49,6 +52,7 @@ A place for the community to share cool uses of Flot!
 
  - [bitcointicker.co](http://bitcointicker.co) uses Flot to provide real time and historical Bitcoin trading 
  information. 
+
 ### Gaming ###
 
  - The browser-based game [Illyriad](http://www.illyriad.co.uk) uses Flot for many in-game charts.
