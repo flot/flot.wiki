@@ -89,3 +89,9 @@ A Rails plugin that provides the functionality of the Flot plugin for jQuery wit
 [Flotomatic](https://github.com/xdotcommer/flotomatic)
 _by [Michael Cowden](https://github.com/xdotcommer)_ -
 A Rails plugin for making Flot graphs simple as pie
+
+#### Scala ####
+
+[scalajs-flot](https://github.com/fancellu/scalajs-flot)
+_by [Dino Fancellu](https://github.com/fancellu)_ -
+Scala.js bindings for Flot and example applications
