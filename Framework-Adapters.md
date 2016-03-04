@@ -95,3 +95,9 @@ A Rails plugin for making Flot graphs simple as pie
 [scalajs-flot](https://github.com/fancellu/scalajs-flot)
 _by [Dino Fancellu](https://github.com/fancellu)_ -
 Scala.js bindings for Flot and example applications
+
+#### AngularJS ####
+
+[angular-flot](https://github.com/develersrl/angular-flot)
+_by [Lorenzo Villani](https://github.com/lvillani)_ -
+An Angular directive that wraps Flotcharts.
