@@ -4,10 +4,6 @@ A place for the community to share cool uses of Flot!
 
  - [SourceForge](http://sourceforge.net) uses Flot to produce charts of [download statistics](http://sourceforge.net/projects/win32svn/files/1.6.17/svn-win32-1.6.17.zip/stats/timeline).
 
-### Agriculture and Cattle Raising ###
-
- - [FAEG - Federação da Agricultura e Pecuária de Goiás](http://sistemafaeg.com.br) uses Flot to generate real time graphing for monitoring cattle slaughter in slaughterhouses - [Pesebem Project](http://sistemafaeg.com.br/programas-servicos/apoio-a-comercializacao/pesebem/8671-pesebem-a-balanca-do-produtor).
-
 ### Cartography ###
 
 - Flot was perfect for creating an [interactive map](http://bullard.esc.cam.ac.uk/~mwd27/map.html) of broadband seismometer locations in the British Isles and north west Europe.
@@ -113,8 +109,6 @@ A place for the community to share cool uses of Flot!
 
  - [Melbourne Burning](http://www.melbourneburning.com) uses Flot to visualize weather data.
 
- - [Meteo Asciano](http://www.meteoasciano.it) uses Flot to [visualize weather data](http://www.meteoasciano.it/?Situazione_Odierna).
-
  - Danny Tsang uses Flot to track [home power usage](http://www.dannytsang.co.uk/index.php/recording-currentcost-data-viewing-it-on-the-web).
 
 ### Science ###
@@ -149,8 +143,6 @@ A place for the community to share cool uses of Flot!
 
 ### Technology ###
 
- - [FindMyRoof](http://www.findmyroof.com) uses Flot to visualize [statistics for major cities](http://www.findmyroof.com/citypedia/ca/san-francisco).
-
  - [carpricegraph.com](http://carpricegraph.com) uses Flot to visualize prices of used automobiles.
 
  - [Uniknotions](http://uniknotions.com) uses Flot to display and compare profile popularity.
@@ -158,8 +150,6 @@ A place for the community to share cool uses of Flot!
  - [Quizmash](http://www.quizmash.com) uses Flot to power charts on its crowd-sourced quiz site.
 
  - [End Point](http://www.endpoint.com) uses Flot to build an [interactive timeline](http://www.endpoint.com/team) of its history.
-
- - [SyncTables](http://synctables.com) uses Flot to plot [turnover statistics](http://synctables.com/turnover-statistics-for-oscommerce.php).
 
  - [The Spectral Game](http://spectralgame.com) uses Flot to build an [Interactive 2D Spectrum Viewer](http://spectralgame.com/2d/2dviewer/1391.htm).
 
