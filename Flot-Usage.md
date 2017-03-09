@@ -2,10 +2,6 @@ A place for the community to share cool uses of Flot!
 
 ### Featured ###
 
- - The [Fedora project](http://fedoraproject.org) uses Flot to [track update metrics](https://admin.fedoraproject.org/updates/metrics).
-
- - NOAA's [western regional headquarters](http://www.wrh.noaa.gov) uses Flot to create [plots](http://www.wrh.noaa.gov/pqr/ms/model_spectrum.php?wfo=pqr) that combine National Weather Service forecasts with the output of multiple weather models.
-
  - [SourceForge](http://sourceforge.net) uses Flot to produce charts of [download statistics](http://sourceforge.net/projects/win32svn/files/1.6.17/svn-win32-1.6.17.zip/stats/timeline).
 
 ### Agriculture and Cattle Raising ###
