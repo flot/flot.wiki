@@ -6,7 +6,7 @@ A place for the community to share cool uses of Flot!
 
 ### Cartography ###
 
-- Flot was perfect for creating an [interactive map](http://bullard.esc.cam.ac.uk/~mwd27/map.html) of broadband seismometer locations in the British Isles and north west Europe.
+- Flot was perfect for creating an [interactive map](http://matt-davis.org.uk/bullard/map.html) of broadband seismometer locations in the British Isles and north west Europe.
 
 ### Education ###
 
