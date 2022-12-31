@@ -9,3 +9,5 @@ Would you like to use Flot with a framework like Rails or Drupal?  Check out the
 You can also take a look at [how other people are using Flot](wiki/Flot-Usage) for a small sampling of cool things that people are doing with the library.
 
 Additional resources are available on [our website](http://www.flotcharts.org), where you can also find the [official Flot blog](http://www.flotcharts.org/blog).
+
+JS courses you can find [here](https://skillcombo.com/topic/javascript/).
